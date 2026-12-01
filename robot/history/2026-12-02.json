@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-01T23:12:29.690Z",
+ "total": 117,
+ "ok": 114,
+ "broken": [
+  "/tool/whatsapp-sales",
+  "/tool/video-prompt",
+  "feature:test-ad"
+ ],
+ "warn": 0,
+ "spacesDown": [],
+ "aiTested": [
+  "/tool/logo-ideas",
+  "/tool/marketing-plan",
+  "/tool/post",
+  "/tool/product-desc",
+  "/tool/proposal",
+  "/tool/review-reply",
+  "/tool/seo-article",
+  "/tool/sheet-analyst",
+  "/tool/tiktok-script",
+  "/tool/video-prompt",
+  "/tool/whatsapp-sales",
+  "/tool/youtube-title"
+ ]
+}
