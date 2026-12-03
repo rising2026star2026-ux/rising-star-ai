@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-03T04:20:49.787Z",
+ "total": 117,
+ "ok": 113,
+ "broken": [
+  "/tool/landing-page",
+  "feature:test-ad",
+  "feature:voice-post",
+  "feature:amazon-competitor"
+ ],
+ "warn": 0,
+ "spacesDown": [],
+ "aiTested": [
+  "/tool/ad-copy",
+  "/tool/adspy",
+  "/tool/business-ideas",
+  "/tool/business-plan",
+  "/tool/caption",
+  "/tool/content-calendar",
+  "/tool/email-reply",
+  "/tool/email-writer",
+  "/tool/image-prompt",
+  "/tool/landing-page",
+  "/tool/logo-ideas",
+  "/tool/marketing-plan"
+ ]
+}
