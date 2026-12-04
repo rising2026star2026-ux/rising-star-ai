@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-04T05:35:15.257Z",
+ "total": 117,
+ "ok": 114,
+ "broken": [
+  "feature:test-ad",
+  "feature:amazon-check",
+  "feature:prompt-builder"
+ ],
+ "warn": 0,
+ "spacesDown": [],
+ "aiTested": [
+  "/tool/post",
+  "/tool/product-desc",
+  "/tool/proposal",
+  "/tool/review-reply",
+  "/tool/seo-article",
+  "/tool/sheet-analyst",
+  "/tool/tiktok-script",
+  "/tool/video-prompt",
+  "/tool/whatsapp-sales",
+  "/tool/youtube-title",
+  "/tool/ad-copy",
+  "/tool/adspy"
+ ]
+}
