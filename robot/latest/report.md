@@ -1,18 +1,16 @@
-# 🤖 تقرير الروبوت · الخميس 10 ديسمبر 2026
+# 🤖 تقرير الروبوت · الجمعة 11 ديسمبر 2026
 
 فحصت **117** صفحة وأداة في 6 دقيقة.
 
-✅ **114** شغالين  ·  ❌ **3** بايظين  ·  ⚠️ **0** محتاجين نظرة
+✅ **115** شغالين  ·  ❌ **2** بايظين  ·  ⚠️ **0** محتاجين نظرة
 
-🎉 **اتصلح من آخر تقرير:** 4 (`feature:catalog`، `feature:voice-post`، `feature:amazon-check`، `feature:amazon-listing`)
+🎉 **اتصلح من آخر تقرير:** 2 (`feature:amazon-competitor`، `feature:prompt-builder`)
 
 ## ❌ بايظ (المستخدم مش هيعرف يستخدمه)
 1. **اختبر إعلانك على 100 زبون**: وقفت عند «بدء الاختبار»: ما حصلش اللي متوقع في الوقت المسموح  
    [افتح](https://rising-star-ai.vercel.app/test-ad) · [📷 صورة](https://github.com/rising2026star2026-ux/rising-star-ai/blob/ci-results/robot/latest/shots/features-test-ad_test-ad.jpg)
-2. **أمازون: تحليل المنافس**: التحليل طلّع خطأ: حصلت مشكلة. جرّب تاني.  
-   [افتح](https://rising-star-ai.vercel.app/amazon/competitor) · [📷 صورة](https://github.com/rising2026star2026-ux/rising-star-ai/blob/ci-results/robot/latest/shots/features-amazon-competitor_amazon_competitor.jpg)
-3. **صانع البرومبتات** 🆕: التوليد ما طلّعش برومبتات في دقيقة ونص  
-   [افتح](https://rising-star-ai.vercel.app/prompts/builder) · [📷 صورة](https://github.com/rising2026star2026-ux/rising-star-ai/blob/ci-results/robot/latest/shots/features-prompt-builder_prompts_builder.jpg)
+2. **فويس نوت لبوستات** 🆕: كتابة البوستات طلّعت خطأ: حصلت مشكلة. جرّب تاني.  
+   [افتح](https://rising-star-ai.vercel.app/voice-post) · [📷 صورة](https://github.com/rising2026star2026-ux/rising-star-ai/blob/ci-results/robot/latest/shots/features-voice-post_voice-post.jpg)
 
 ## 🧪 الروبوت جرّب إيه النهارده
 - فتح **105** صفحة على مقاس موبايل.
@@ -24,9 +22,8 @@
 
 - `feature:test-ad` [broken] وقفت عند «بدء الاختبار»: ما حصلش اللي متوقع في الوقت المسموح
   - locator.click: Timeout 30000ms exceeded. Call log: - waiting for getByRole('button', { name: 'اعرض إعلاني على 100 زبون' })
-- `feature:amazon-competitor` [broken] التحليل طلّع خطأ: حصلت مشكلة. جرّب تاني.
-  - api: 504 POST https://rising-star-ai.vercel.app/api/amazon/competitor
-- `feature:prompt-builder` [broken] التوليد ما طلّعش برومبتات في دقيقة ونص
+- `feature:voice-post` [broken] كتابة البوستات طلّعت خطأ: حصلت مشكلة. جرّب تاني.
+  - api: 504 POST https://rising-star-ai.vercel.app/api/ad-pack
 
 النتايج كاملة: `ci-results/robot/latest/results.json`
 </details>
