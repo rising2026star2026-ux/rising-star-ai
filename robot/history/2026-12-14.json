@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-14T21:40:24.117Z",
+ "total": 117,
+ "ok": 114,
+ "broken": [
+  "feature:test-ad",
+  "feature:photo-ad",
+  "feature:prompt-builder"
+ ],
+ "warn": 0,
+ "spacesDown": [],
+ "aiTested": [
+  "/tool/ad-copy",
+  "/tool/adspy",
+  "/tool/business-ideas",
+  "/tool/business-plan",
+  "/tool/caption",
+  "/tool/content-calendar",
+  "/tool/email-reply",
+  "/tool/email-writer",
+  "/tool/image-prompt",
+  "/tool/landing-page",
+  "/tool/logo-ideas",
+  "/tool/marketing-plan"
+ ]
+}
