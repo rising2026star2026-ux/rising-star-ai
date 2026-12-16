@@ -1,17 +1,22 @@
 {
- "date": "2026-12-14T21:40:24.117Z",
+ "date": "2026-12-16T00:46:13.883Z",
  "total": 117,
- "ok": 114,
+ "ok": 107,
  "broken": [
+  "/tool/landing-page",
+  "/tool/caption",
+  "/tool/product-desc",
+  "/tool/image-prompt",
   "feature:test-ad",
   "feature:photo-ad",
-  "feature:prompt-builder"
+  "feature:voice-post",
+  "feature:prompt-builder",
+  "feature:image-reader",
+  "feature:amazon-check"
  ],
  "warn": 0,
  "spacesDown": [],
  "aiTested": [
-  "/tool/ad-copy",
-  "/tool/adspy",
   "/tool/business-ideas",
   "/tool/business-plan",
   "/tool/caption",
@@ -21,6 +26,8 @@
   "/tool/image-prompt",
   "/tool/landing-page",
   "/tool/logo-ideas",
-  "/tool/marketing-plan"
+  "/tool/marketing-plan",
+  "/tool/post",
+  "/tool/product-desc"
  ]
 }
