@@ -1,18 +1,12 @@
 {
- "date": "2026-12-16T00:46:13.883Z",
+ "date": "2026-12-16T15:39:01.543Z",
  "total": 117,
- "ok": 107,
+ "ok": 113,
  "broken": [
-  "/tool/landing-page",
-  "/tool/caption",
   "/tool/product-desc",
-  "/tool/image-prompt",
   "feature:test-ad",
-  "feature:photo-ad",
   "feature:voice-post",
-  "feature:prompt-builder",
-  "feature:image-reader",
-  "feature:amazon-check"
+  "feature:amazon-competitor"
  ],
  "warn": 0,
  "spacesDown": [],
