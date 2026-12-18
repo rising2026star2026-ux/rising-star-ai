@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-18T10:48:53.291Z",
+ "total": 117,
+ "ok": 108,
+ "broken": [
+  "/tool/review-reply",
+  "/tool/product-desc",
+  "feature:test-ad",
+  "feature:voice-post",
+  "feature:photo-ad",
+  "feature:amazon-check",
+  "feature:amazon-listing",
+  "feature:amazon-competitor",
+  "feature:prompt-builder"
+ ],
+ "warn": 0,
+ "spacesDown": [],
+ "aiTested": [
+  "/tool/caption",
+  "/tool/content-calendar",
+  "/tool/email-reply",
+  "/tool/email-writer",
+  "/tool/image-prompt",
+  "/tool/landing-page",
+  "/tool/logo-ideas",
+  "/tool/marketing-plan",
+  "/tool/post",
+  "/tool/product-desc",
+  "/tool/proposal",
+  "/tool/review-reply"
+ ]
+}
