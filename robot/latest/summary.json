@@ -1,32 +1,28 @@
 {
- "date": "2026-12-18T10:48:53.291Z",
+ "date": "2026-12-19T10:19:51.380Z",
  "total": 117,
- "ok": 108,
+ "ok": 112,
  "broken": [
-  "/tool/review-reply",
-  "/tool/product-desc",
+  "/tool/caption",
   "feature:test-ad",
-  "feature:voice-post",
-  "feature:photo-ad",
   "feature:amazon-check",
   "feature:amazon-listing",
-  "feature:amazon-competitor",
   "feature:prompt-builder"
  ],
  "warn": 0,
  "spacesDown": [],
  "aiTested": [
+  "/tool/seo-article",
+  "/tool/sheet-analyst",
+  "/tool/tiktok-script",
+  "/tool/video-prompt",
+  "/tool/whatsapp-sales",
+  "/tool/youtube-title",
+  "/tool/ad-copy",
+  "/tool/adspy",
+  "/tool/business-ideas",
+  "/tool/business-plan",
   "/tool/caption",
-  "/tool/content-calendar",
-  "/tool/email-reply",
-  "/tool/email-writer",
-  "/tool/image-prompt",
-  "/tool/landing-page",
-  "/tool/logo-ideas",
-  "/tool/marketing-plan",
-  "/tool/post",
-  "/tool/product-desc",
-  "/tool/proposal",
-  "/tool/review-reply"
+  "/tool/content-calendar"
  ]
 }
