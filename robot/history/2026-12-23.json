@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-23T11:50:39.544Z",
+ "total": 117,
+ "ok": 114,
+ "broken": [
+  "feature:test-ad",
+  "feature:voice-post",
+  "feature:amazon-competitor"
+ ],
+ "warn": 0,
+ "spacesDown": [],
+ "aiTested": [
+  "/tool/whatsapp-sales",
+  "/tool/youtube-title",
+  "/tool/ad-copy",
+  "/tool/adspy",
+  "/tool/business-ideas",
+  "/tool/business-plan",
+  "/tool/caption",
+  "/tool/content-calendar",
+  "/tool/email-reply",
+  "/tool/email-writer",
+  "/tool/image-prompt",
+  "/tool/landing-page"
+ ]
+}
