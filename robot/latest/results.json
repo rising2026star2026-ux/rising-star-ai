@@ -2,8 +2,8 @@
  "meta": {
   "base": "https://rising-star-ai.vercel.app",
   "repo": "rising2026star2026-ux/rising-star-ai",
-  "started": 1798026639544,
-  "durationMs": 266605,
+  "started": 1798113440857,
+  "durationMs": 331494,
   "pagesChecked": 105,
   "dirChecked": 0,
   "dirTotal": 0,
@@ -12,18 +12,18 @@
   "aiRun": 12,
   "aiTotal": 22,
   "aiTested": [
+   "/tool/logo-ideas",
+   "/tool/marketing-plan",
+   "/tool/post",
+   "/tool/product-desc",
+   "/tool/proposal",
+   "/tool/review-reply",
+   "/tool/seo-article",
+   "/tool/sheet-analyst",
+   "/tool/tiktok-script",
+   "/tool/video-prompt",
    "/tool/whatsapp-sales",
-   "/tool/youtube-title",
-   "/tool/ad-copy",
-   "/tool/adspy",
-   "/tool/business-ideas",
-   "/tool/business-plan",
-   "/tool/caption",
-   "/tool/content-calendar",
-   "/tool/email-reply",
-   "/tool/email-writer",
-   "/tool/image-prompt",
-   "/tool/landing-page"
+   "/tool/youtube-title"
   ],
   "pageOnly": []
  },
@@ -38,7 +38,7 @@
     "console: Failed to load resource: the server responded with a status of 404 ()"
    ],
    "shots": [],
-   "ms": 1182,
+   "ms": 782,
    "notes": [],
    "status": "ok"
   },
@@ -48,11 +48,9 @@
    "name": "مقارنة الأنشطة التجارية",
    "group": "pages",
    "problems": [],
-   "tech": [
-    "console: Failed to load resource: the server responded with a status of 404 ()"
-   ],
+   "tech": [],
    "shots": [],
-   "ms": 1164,
+   "ms": 835,
    "notes": [],
    "status": "ok"
   },
@@ -66,7 +64,7 @@
     "console: Failed to load resource: the server responded with a status of 404 ()"
    ],
    "shots": [],
-   "ms": 1002,
+   "ms": 798,
    "notes": [],
    "status": "ok"
   },
@@ -76,11 +74,9 @@
    "name": "كل أدوات تجارتك في مكان واحد",
    "group": "pages",
    "problems": [],
-   "tech": [
-    "console: Failed to load resource: the server responded with a status of 404 ()"
-   ],
+   "tech": [],
    "shots": [],
-   "ms": 1002,
+   "ms": 853,
    "notes": [],
    "status": "ok"
   },
@@ -92,7 +88,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 399,
+   "ms": 320,
    "notes": [],
    "status": "ok"
   },
@@ -104,7 +100,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 523,
+   "ms": 454,
    "notes": [],
    "status": "ok"
   },
@@ -116,7 +112,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 521,
+   "ms": 471,
    "notes": [],
    "status": "ok"
   },
@@ -128,7 +124,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 515,
+   "ms": 399,
    "notes": [],
    "status": "ok"
   },
@@ -140,7 +136,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 426,
+   "ms": 326,
    "notes": [],
    "status": "ok"
   },
@@ -152,7 +148,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 662,
+   "ms": 450,
    "notes": [],
    "status": "ok"
   },
@@ -176,7 +172,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 515,
+   "ms": 513,
    "notes": [],
    "status": "ok"
   },
@@ -188,7 +184,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 370,
+   "ms": 281,
    "notes": [],
    "status": "ok"
   },
@@ -200,7 +196,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 377,
+   "ms": 389,
    "notes": [],
    "status": "ok"
   },
@@ -212,7 +208,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 496,
+   "ms": 380,
    "notes": [],
    "status": "ok"
   },
@@ -224,7 +220,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 510,
+   "ms": 477,
    "notes": [],
    "status": "ok"
   },
@@ -236,19 +232,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 380,
-   "notes": [],
-   "status": "ok"
-  },
-  {
-   "key": "/maker/create",
-   "path": "/maker/create",
-   "name": "صورة من وصف عربي",
-   "group": "pages",
-   "problems": [],
-   "tech": [],
-   "shots": [],
-   "ms": 391,
+   "ms": 303,
    "notes": [],
    "status": "ok"
   },
@@ -260,7 +244,19 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 333,
+   "ms": 292,
+   "notes": [],
+   "status": "ok"
+  },
+  {
+   "key": "/maker/create",
+   "path": "/maker/create",
+   "name": "صورة من وصف عربي",
+   "group": "pages",
+   "problems": [],
+   "tech": [],
+   "shots": [],
+   "ms": 311,
    "notes": [],
    "status": "ok"
   },
@@ -272,7 +268,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 445,
+   "ms": 416,
    "notes": [],
    "status": "ok"
   },
@@ -284,7 +280,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 628,
+   "ms": 349,
    "notes": [],
    "status": "ok"
   },
@@ -296,7 +292,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 488,
+   "ms": 423,
    "notes": [],
    "status": "ok"
   },
@@ -308,7 +304,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 212,
+   "ms": 236,
    "notes": [],
    "status": "ok"
   },
@@ -320,7 +316,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 665,
+   "ms": 383,
    "notes": [],
    "status": "ok"
   },
@@ -332,7 +328,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 315,
+   "ms": 345,
    "notes": [],
    "status": "ok"
   },
@@ -344,7 +340,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 291,
+   "ms": 273,
    "notes": [],
    "status": "ok"
   },
@@ -356,7 +352,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 364,
+   "ms": 301,
    "notes": [],
    "status": "ok"
   },
@@ -368,7 +364,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 259,
+   "ms": 331,
    "notes": [],
    "status": "ok"
   },
@@ -380,7 +376,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 281,
+   "ms": 293,
    "notes": [],
    "status": "ok"
   },
@@ -392,7 +388,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 432,
+   "ms": 266,
    "notes": [],
    "status": "ok"
   },
@@ -404,7 +400,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 431,
+   "ms": 320,
    "notes": [],
    "status": "ok"
   },
@@ -416,7 +412,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 295,
+   "ms": 318,
    "notes": [],
    "status": "ok"
   },
@@ -428,7 +424,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 279,
+   "ms": 248,
    "notes": [],
    "status": "ok"
   },
@@ -440,7 +436,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 371,
+   "ms": 253,
    "notes": [],
    "status": "ok"
   },
@@ -452,7 +448,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 429,
+   "ms": 330,
    "notes": [],
    "status": "ok"
   },
@@ -464,7 +460,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 360,
+   "ms": 321,
    "notes": [],
    "status": "ok"
   },
@@ -476,7 +472,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 278,
+   "ms": 268,
    "notes": [],
    "status": "ok"
   },
@@ -488,7 +484,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 435,
+   "ms": 228,
    "notes": [],
    "status": "ok"
   },
@@ -500,7 +496,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 548,
+   "ms": 350,
    "notes": [],
    "status": "ok"
   },
@@ -512,7 +508,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 428,
+   "ms": 296,
    "notes": [],
    "status": "ok"
   },
@@ -524,7 +520,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 308,
+   "ms": 282,
    "notes": [],
    "status": "ok"
   },
@@ -536,7 +532,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 260,
+   "ms": 238,
    "notes": [],
    "status": "ok"
   },
@@ -548,7 +544,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 384,
+   "ms": 334,
    "notes": [],
    "status": "ok"
   },
@@ -560,7 +556,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 611,
+   "ms": 436,
    "notes": [],
    "status": "ok"
   },
@@ -572,7 +568,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 491,
+   "ms": 246,
    "notes": [],
    "status": "ok"
   },
@@ -584,7 +580,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 404,
+   "ms": 296,
    "notes": [],
    "status": "ok"
   },
@@ -596,7 +592,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 425,
+   "ms": 313,
    "notes": [],
    "status": "ok"
   },
@@ -608,7 +604,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 595,
+   "ms": 316,
    "notes": [],
    "status": "ok"
   },
@@ -620,7 +616,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 528,
+   "ms": 239,
    "notes": [],
    "status": "ok"
   },
@@ -632,7 +628,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 321,
+   "ms": 293,
    "notes": [],
    "status": "ok"
   },
@@ -644,7 +640,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 448,
+   "ms": 360,
    "notes": [],
    "status": "ok"
   },
@@ -656,7 +652,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 589,
+   "ms": 271,
    "notes": [],
    "status": "ok"
   },
@@ -668,7 +664,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 433,
+   "ms": 250,
    "notes": [],
    "status": "ok"
   },
@@ -680,7 +676,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 348,
+   "ms": 285,
    "notes": [],
    "status": "ok"
   },
@@ -692,7 +688,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 319,
+   "ms": 366,
    "notes": [],
    "status": "ok"
   },
@@ -704,7 +700,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 527,
+   "ms": 283,
    "notes": [],
    "status": "ok"
   },
@@ -716,7 +712,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 321,
+   "ms": 300,
    "notes": [],
    "status": "ok"
   },
@@ -728,19 +724,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 250,
-   "notes": [],
-   "status": "ok"
-  },
-  {
-   "key": "/maker/ltx-studio",
-   "path": "/maker/ltx-studio",
-   "name": "LTX Studio",
-   "group": "pages",
-   "problems": [],
-   "tech": [],
-   "shots": [],
-   "ms": 361,
+   "ms": 294,
    "notes": [],
    "status": "ok"
   },
@@ -752,7 +736,19 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 535,
+   "ms": 331,
+   "notes": [],
+   "status": "ok"
+  },
+  {
+   "key": "/maker/ltx-studio",
+   "path": "/maker/ltx-studio",
+   "name": "LTX Studio",
+   "group": "pages",
+   "problems": [],
+   "tech": [],
+   "shots": [],
+   "ms": 300,
    "notes": [],
    "status": "ok"
   },
@@ -764,7 +760,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 432,
+   "ms": 261,
    "notes": [],
    "status": "ok"
   },
@@ -776,7 +772,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 399,
+   "ms": 258,
    "notes": [],
    "status": "ok"
   },
@@ -788,31 +784,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 261,
-   "notes": [],
-   "status": "ok"
-  },
-  {
-   "key": "/maker/clipchamp",
-   "path": "/maker/clipchamp",
-   "name": "Clipchamp",
-   "group": "pages",
-   "problems": [],
-   "tech": [],
-   "shots": [],
-   "ms": 527,
-   "notes": [],
-   "status": "ok"
-  },
-  {
-   "key": "/maker/vn-editor",
-   "path": "/maker/vn-editor",
-   "name": "VN Video Editor",
-   "group": "pages",
-   "problems": [],
-   "tech": [],
-   "shots": [],
-   "ms": 372,
+   "ms": 376,
    "notes": [],
    "status": "ok"
   },
@@ -824,7 +796,31 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 561,
+   "ms": 325,
+   "notes": [],
+   "status": "ok"
+  },
+  {
+   "key": "/maker/clipchamp",
+   "path": "/maker/clipchamp",
+   "name": "Clipchamp",
+   "group": "pages",
+   "problems": [],
+   "tech": [],
+   "shots": [],
+   "ms": 408,
+   "notes": [],
+   "status": "ok"
+  },
+  {
+   "key": "/maker/vn-editor",
+   "path": "/maker/vn-editor",
+   "name": "VN Video Editor",
+   "group": "pages",
+   "problems": [],
+   "tech": [],
+   "shots": [],
+   "ms": 261,
    "notes": [],
    "status": "ok"
   },
@@ -836,7 +832,19 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 291,
+   "ms": 317,
+   "notes": [],
+   "status": "ok"
+  },
+  {
+   "key": "/tool/landing-page",
+   "path": "/tool/landing-page",
+   "name": "صفحة الهبوط",
+   "group": "pages",
+   "problems": [],
+   "tech": [],
+   "shots": [],
+   "ms": 394,
    "notes": [],
    "status": "ok"
   },
@@ -844,77 +852,53 @@
    "key": "/tool/ad-copy",
    "path": "/tool/ad-copy",
    "name": "نص إعلاني",
-   "group": "ai",
+   "group": "pages",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 585,
-   "notes": [
-    "1301 حرف في 28 ثانية"
-   ],
-   "status": "ok"
-  },
-  {
-   "key": "/tool/landing-page",
-   "path": "/tool/landing-page",
-   "name": "صفحة الهبوط",
-   "group": "ai",
-   "problems": [],
-   "tech": [],
-   "shots": [],
-   "ms": 564,
-   "notes": [
-    "1219 حرف في 2 ثانية"
-   ],
+   "ms": 393,
+   "notes": [],
    "status": "ok"
   },
   {
    "key": "/tool/seo-article",
    "path": "/tool/seo-article",
    "name": "مقال SEO",
-   "group": "pages",
+   "group": "ai",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 609,
-   "notes": [],
+   "ms": 284,
+   "notes": [
+    "2860 حرف في 30 ثانية"
+   ],
    "status": "ok"
   },
   {
    "key": "/tool/marketing-plan",
    "path": "/tool/marketing-plan",
    "name": "خطة تسويق شهرية",
-   "group": "pages",
+   "group": "ai",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 334,
-   "notes": [],
+   "ms": 281,
+   "notes": [
+    "2126 حرف في 9 ثانية"
+   ],
    "status": "ok"
   },
   {
    "key": "/tool/post",
    "path": "/tool/post",
    "name": "كاتب المنشورات",
-   "group": "pages",
-   "problems": [],
-   "tech": [],
-   "shots": [],
-   "ms": 661,
-   "notes": [],
-   "status": "ok"
-  },
-  {
-   "key": "/tool/caption",
-   "path": "/tool/caption",
-   "name": "كابشن إنستجرام",
    "group": "ai",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 501,
+   "ms": 349,
    "notes": [
-    "393 حرف في 4 ثانية"
+    "466 حرف في 16 ثانية"
    ],
    "status": "ok"
   },
@@ -922,26 +906,38 @@
    "key": "/tool/adspy",
    "path": "/tool/adspy",
    "name": "Adspy عربي: جاسوس الإعلانات",
-   "group": "ai",
+   "group": "pages",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 661,
-   "notes": [
-    "2066 حرف في 5 ثانية"
-   ],
+   "ms": 452,
+   "notes": [],
+   "status": "ok"
+  },
+  {
+   "key": "/tool/caption",
+   "path": "/tool/caption",
+   "name": "كابشن إنستجرام",
+   "group": "pages",
+   "problems": [],
+   "tech": [],
+   "shots": [],
+   "ms": 258,
+   "notes": [],
    "status": "ok"
   },
   {
    "key": "/tool/tiktok-script",
    "path": "/tool/tiktok-script",
    "name": "سكريبت فيديو قصير",
-   "group": "pages",
+   "group": "ai",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 270,
-   "notes": [],
+   "ms": 331,
+   "notes": [
+    "1182 حرف في 28 ثانية"
+   ],
    "status": "ok"
   },
   {
@@ -952,9 +948,9 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 551,
+   "ms": 299,
    "notes": [
-    "732 حرف في 6 ثانية"
+    "705 حرف في 6 ثانية"
    ],
    "status": "ok"
   },
@@ -962,78 +958,78 @@
    "key": "/tool/content-calendar",
    "path": "/tool/content-calendar",
    "name": "جدول محتوى 30 يوم",
-   "group": "ai",
+   "group": "pages",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 531,
-   "notes": [
-    "1790 حرف في 26 ثانية"
-   ],
+   "ms": 365,
+   "notes": [],
    "status": "ok"
   },
   {
    "key": "/tool/business-plan",
    "path": "/tool/business-plan",
    "name": "خطة عمل مختصرة",
-   "group": "ai",
+   "group": "pages",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 616,
-   "notes": [
-    "2115 حرف في 10 ثانية"
-   ],
+   "ms": 319,
+   "notes": [],
    "status": "ok"
   },
   {
    "key": "/tool/business-ideas",
    "path": "/tool/business-ideas",
    "name": "أفكار مشاريع",
-   "group": "ai",
+   "group": "pages",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 352,
-   "notes": [
-    "3340 حرف في 7 ثانية"
-   ],
+   "ms": 274,
+   "notes": [],
    "status": "ok"
   },
   {
    "key": "/tool/proposal",
    "path": "/tool/proposal",
    "name": "عرض الخدمة",
-   "group": "pages",
+   "group": "ai",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 625,
-   "notes": [],
+   "ms": 254,
+   "notes": [
+    "1799 حرف في 28 ثانية"
+   ],
    "status": "ok"
   },
   {
    "key": "/tool/product-desc",
    "path": "/tool/product-desc",
    "name": "وصف المنتج",
-   "group": "pages",
+   "group": "ai",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 778,
-   "notes": [],
+   "ms": 409,
+   "notes": [
+    "1094 حرف في 33 ثانية"
+   ],
    "status": "ok"
   },
   {
    "key": "/tool/review-reply",
    "path": "/tool/review-reply",
    "name": "الرد على التقييمات",
-   "group": "pages",
+   "group": "ai",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 646,
-   "notes": [],
+   "ms": 313,
+   "notes": [
+    "637 حرف في 3 ثانية"
+   ],
    "status": "ok"
   },
   {
@@ -1044,9 +1040,9 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 544,
+   "ms": 277,
    "notes": [
-    "715 حرف في 3 ثانية"
+    "546 حرف في 27 ثانية"
    ],
    "status": "ok"
   },
@@ -1054,90 +1050,64 @@
    "key": "/tool/email-writer",
    "path": "/tool/email-writer",
    "name": "كاتب الإيميلات",
-   "group": "ai",
+   "group": "pages",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 412,
-   "notes": [
-    "370 حرف في 26 ثانية"
-   ],
+   "ms": 279,
+   "notes": [],
    "status": "ok"
   },
   {
    "key": "/tool/email-reply",
    "path": "/tool/email-reply",
    "name": "الرد على الإيميل",
-   "group": "ai",
+   "group": "pages",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 604,
-   "notes": [
-    "385 حرف في 2 ثانية"
-   ],
+   "ms": 453,
+   "notes": [],
    "status": "ok"
   },
   {
    "key": "/tool/image-prompt",
    "path": "/tool/image-prompt",
    "name": "برومبت الصور",
-   "group": "ai",
+   "group": "pages",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 623,
-   "notes": [
-    "915 حرف في 1 ثانية"
-   ],
+   "ms": 383,
+   "notes": [],
    "status": "ok"
   },
   {
    "key": "/tool/logo-ideas",
    "path": "/tool/logo-ideas",
    "name": "أفكار اللوجو",
-   "group": "pages",
+   "group": "ai",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 494,
-   "notes": [],
+   "ms": 388,
+   "notes": [
+    "1839 حرف في 29 ثانية"
+   ],
    "status": "ok"
   },
   {
    "key": "/tool/video-prompt",
    "path": "/tool/video-prompt",
    "name": "برومبت الفيديو",
-   "group": "pages",
+   "group": "ai",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 454,
-   "notes": [],
-   "status": "ok"
-  },
-  {
-   "key": "/tool/sheet-analyst",
-   "path": "/tool/sheet-analyst",
-   "name": "محلل الجداول",
-   "group": "pages",
-   "problems": [],
-   "tech": [],
-   "shots": [],
-   "ms": 618,
-   "notes": [],
-   "status": "ok"
-  },
-  {
-   "key": "/tool/photo-editor",
-   "path": "/tool/photo-editor",
-   "name": "محرر الصور",
-   "group": "tools",
-   "problems": [],
-   "tech": [],
-   "shots": [],
-   "ms": 470,
-   "notes": [],
+   "ms": 316,
+   "notes": [
+    "737 حرف في 27 ثانية"
+   ],
    "status": "ok"
   },
   {
@@ -1148,7 +1118,33 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 633,
+   "ms": 363,
+   "notes": [],
+   "status": "ok"
+  },
+  {
+   "key": "/tool/sheet-analyst",
+   "path": "/tool/sheet-analyst",
+   "name": "محلل الجداول",
+   "group": "ai",
+   "problems": [],
+   "tech": [],
+   "shots": [],
+   "ms": 415,
+   "notes": [
+    "185 حرف في 26 ثانية"
+   ],
+   "status": "ok"
+  },
+  {
+   "key": "/tool/photo-editor",
+   "path": "/tool/photo-editor",
+   "name": "محرر الصور",
+   "group": "tools",
+   "problems": [],
+   "tech": [],
+   "shots": [],
+   "ms": 341,
    "notes": [],
    "status": "ok"
   },
@@ -1160,7 +1156,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 338,
+   "ms": 329,
    "notes": [],
    "status": "ok"
   },
@@ -1172,19 +1168,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 575,
-   "notes": [],
-   "status": "ok"
-  },
-  {
-   "key": "/tool/image-compress",
-   "path": "/tool/image-compress",
-   "name": "ضغط الصور",
-   "group": "tools",
-   "problems": [],
-   "tech": [],
-   "shots": [],
-   "ms": 533,
+   "ms": 391,
    "notes": [],
    "status": "ok"
   },
@@ -1196,7 +1180,19 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 621,
+   "ms": 316,
+   "notes": [],
+   "status": "ok"
+  },
+  {
+   "key": "/tool/image-compress",
+   "path": "/tool/image-compress",
+   "name": "ضغط الصور",
+   "group": "tools",
+   "problems": [],
+   "tech": [],
+   "shots": [],
+   "ms": 302,
    "notes": [],
    "status": "ok"
   },
@@ -1208,7 +1204,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 341,
+   "ms": 343,
    "notes": [],
    "status": "ok"
   },
@@ -1220,7 +1216,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 542,
+   "ms": 439,
    "notes": [],
    "status": "ok"
   },
@@ -1232,7 +1228,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 518,
+   "ms": 373,
    "notes": [],
    "status": "ok"
   },
@@ -1244,7 +1240,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 502,
+   "ms": 280,
    "notes": [],
    "status": "ok"
   },
@@ -1256,7 +1252,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 393,
+   "ms": 316,
    "notes": [],
    "status": "ok"
   },
@@ -1268,19 +1264,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 482,
-   "notes": [],
-   "status": "ok"
-  },
-  {
-   "key": "/tool/image-enhance",
-   "path": "/tool/image-enhance",
-   "name": "تحسين الصور وتكبيرها",
-   "group": "tools",
-   "problems": [],
-   "tech": [],
-   "shots": [],
-   "ms": 515,
+   "ms": 400,
    "notes": [],
    "status": "ok"
   },
@@ -1292,7 +1276,19 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 577,
+   "ms": 343,
+   "notes": [],
+   "status": "ok"
+  },
+  {
+   "key": "/tool/image-enhance",
+   "path": "/tool/image-enhance",
+   "name": "تحسين الصور وتكبيرها",
+   "group": "tools",
+   "problems": [],
+   "tech": [],
+   "shots": [],
+   "ms": 292,
    "notes": [],
    "status": "ok"
   },
@@ -1304,7 +1300,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 319,
+   "ms": 301,
    "notes": [],
    "status": "ok"
   },
@@ -1316,31 +1312,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 310,
-   "notes": [],
-   "status": "ok"
-  },
-  {
-   "key": "feature:catalog",
-   "path": "/catalog",
-   "name": "كتالوج في دقيقة",
-   "group": "features",
-   "problems": [],
-   "tech": [],
-   "shots": [],
-   "ms": 13742,
-   "notes": [],
-   "status": "ok"
-  },
-  {
-   "key": "feature:photo-ad",
-   "path": "/photo-ad",
-   "name": "صوّرها بموبايلك (إعلان من صورة)",
-   "group": "features",
-   "problems": [],
-   "tech": [],
-   "shots": [],
-   "ms": 14619,
+   "ms": 278,
    "notes": [],
    "status": "ok"
   },
@@ -1352,31 +1324,19 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 16591,
+   "ms": 9421,
    "notes": [],
    "status": "ok"
   },
   {
-   "key": "feature:amazon-check",
-   "path": "/amazon/check",
-   "name": "أمازون: فاحص رفض الليستنج",
+   "key": "feature:catalog",
+   "path": "/catalog",
+   "name": "كتالوج في دقيقة",
    "group": "features",
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 6728,
-   "notes": [],
-   "status": "ok"
-  },
-  {
-   "key": "feature:amazon-listing",
-   "path": "/amazon/listing",
-   "name": "أمازون: كاتب الليستنج",
-   "group": "features",
-   "problems": [],
-   "tech": [],
-   "shots": [],
-   "ms": 13713,
+   "ms": 26409,
    "notes": [],
    "status": "ok"
   },
@@ -1397,21 +1357,30 @@
    "shots": [
     "shots/features-test-ad_test-ad.jpg"
    ],
-   "ms": 32438,
+   "ms": 32281,
    "notes": [],
    "status": "broken"
   },
   {
-   "key": "feature:amazon-profit",
-   "path": "/amazon/profit",
-   "name": "أمازون: حاسبة الربح الصافي",
+   "key": "feature:photo-ad",
+   "path": "/photo-ad",
+   "name": "صوّرها بموبايلك (إعلان من صورة)",
    "group": "features",
-   "problems": [],
-   "tech": [],
-   "shots": [],
-   "ms": 2382,
+   "problems": [
+    {
+     "level": "broken",
+     "text": "كتابة الإعلان ما خلصتش في دقيقة ونص"
+    }
+   ],
+   "tech": [
+    "api: 504 POST https://rising-star-ai.vercel.app/api/ad-pack"
+   ],
+   "shots": [
+    "shots/features-photo-ad_photo-ad.jpg"
+   ],
+   "ms": 110658,
    "notes": [],
-   "status": "ok"
+   "status": "broken"
   },
   {
    "key": "feature:voice-post",
@@ -1430,9 +1399,45 @@
    "shots": [
     "shots/features-voice-post_voice-post.jpg"
    ],
-   "ms": 65869,
+   "ms": 65776,
    "notes": [],
    "status": "broken"
+  },
+  {
+   "key": "feature:amazon-listing",
+   "path": "/amazon/listing",
+   "name": "أمازون: كاتب الليستنج",
+   "group": "features",
+   "problems": [],
+   "tech": [],
+   "shots": [],
+   "ms": 11638,
+   "notes": [],
+   "status": "ok"
+  },
+  {
+   "key": "feature:amazon-competitor",
+   "path": "/amazon/competitor",
+   "name": "أمازون: تحليل المنافس",
+   "group": "features",
+   "problems": [],
+   "tech": [],
+   "shots": [],
+   "ms": 10274,
+   "notes": [],
+   "status": "ok"
+  },
+  {
+   "key": "feature:amazon-profit",
+   "path": "/amazon/profit",
+   "name": "أمازون: حاسبة الربح الصافي",
+   "group": "features",
+   "problems": [],
+   "tech": [],
+   "shots": [],
+   "ms": 2381,
+   "notes": [],
+   "status": "ok"
   },
   {
    "key": "feature:image-reader",
@@ -1442,7 +1447,7 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 7194,
+   "ms": 7257,
    "notes": [],
    "status": "ok"
   },
@@ -1454,44 +1459,42 @@
    "problems": [],
    "tech": [],
    "shots": [],
-   "ms": 2458,
+   "ms": 2665,
    "notes": [],
    "status": "ok"
   },
   {
-   "key": "feature:amazon-competitor",
-   "path": "/amazon/competitor",
-   "name": "أمازون: تحليل المنافس",
+   "key": "feature:amazon-check",
+   "path": "/amazon/check",
+   "name": "أمازون: فاحص رفض الليستنج",
    "group": "features",
-   "problems": [
-    {
-     "level": "broken",
-     "text": "التحليل طلّع خطأ: حصلت مشكلة. جرّب تاني."
-    }
-   ],
-   "tech": [
-    "api: 504 POST https://rising-star-ai.vercel.app/api/amazon/competitor"
-   ],
-   "shots": [
-    "shots/features-amazon-competitor_amazon_competitor.jpg"
-   ],
-   "ms": 63332,
+   "problems": [],
+   "tech": [],
+   "shots": [],
+   "ms": 59851,
    "notes": [],
-   "status": "broken"
+   "status": "ok"
   },
   {
    "key": "feature:prompt-builder",
    "path": "/prompts/builder",
    "name": "صانع البرومبتات",
    "group": "features",
-   "problems": [],
+   "problems": [
+    {
+     "level": "broken",
+     "text": "التوليد طلّع خطأ: حصلت مشكلة. جرّب تاني."
+    }
+   ],
    "tech": [
     "api: 504 POST https://rising-star-ai.vercel.app/api/prompt-gen"
    ],
-   "shots": [],
-   "ms": 77553,
+   "shots": [
+    "shots/features-prompt-builder_prompts_builder.jpg"
+   ],
+   "ms": 62633,
    "notes": [],
-   "status": "ok"
+   "status": "broken"
   }
  ],
  "runs": [
@@ -1502,107 +1505,7 @@
    "name": "إزالة الخلفية",
    "problems": [],
    "tech": [],
-   "ms": 9741,
-   "note": ""
-  },
-  {
-   "group": "features",
-   "key": "feature:catalog",
-   "path": "/catalog",
-   "name": "كتالوج في دقيقة",
-   "problems": [],
-   "tech": [],
-   "ms": 13742,
-   "note": ""
-  },
-  {
-   "group": "features",
-   "key": "feature:photo-ad",
-   "path": "/photo-ad",
-   "name": "صوّرها بموبايلك (إعلان من صورة)",
-   "problems": [],
-   "tech": [],
-   "ms": 14619,
-   "note": ""
-  },
-  {
-   "group": "tools",
-   "key": "/tool/photo-editor",
-   "path": "/tool/photo-editor",
-   "name": "محرر الصور",
-   "problems": [],
-   "tech": [],
-   "ms": 2348,
-   "note": ""
-  },
-  {
-   "group": "tools",
-   "key": "/tool/poster-maker",
-   "path": "/tool/poster-maker",
-   "name": "مصمم البوستات",
-   "problems": [],
-   "tech": [],
-   "ms": 2401,
-   "note": ""
-  },
-  {
-   "group": "tools",
-   "key": "/tool/image-resize",
-   "path": "/tool/image-resize",
-   "name": "تغيير مقاس الصور",
-   "problems": [],
-   "tech": [],
-   "ms": 2408,
-   "note": ""
-  },
-  {
-   "group": "tools",
-   "key": "/tool/image-compress",
-   "path": "/tool/image-compress",
-   "name": "ضغط الصور",
-   "problems": [],
-   "tech": [],
-   "ms": 2348,
-   "note": ""
-  },
-  {
-   "group": "tools",
-   "key": "/tool/image-convert",
-   "path": "/tool/image-convert",
-   "name": "تحويل صيغة الصور",
-   "problems": [],
-   "tech": [],
-   "ms": 2389,
-   "note": ""
-  },
-  {
-   "group": "tools",
-   "key": "/tool/watermark",
-   "path": "/tool/watermark",
-   "name": "العلامة المائية",
-   "problems": [],
-   "tech": [],
-   "ms": 2316,
-   "note": ""
-  },
-  {
-   "group": "tools",
-   "key": "/tool/color-extract",
-   "path": "/tool/color-extract",
-   "name": "ألوان من صورة",
-   "problems": [],
-   "tech": [],
-   "ms": 2263,
-   "note": ""
-  },
-  {
-   "group": "tools",
-   "key": "/tool/images-to-pdf",
-   "path": "/tool/images-to-pdf",
-   "name": "صور إلى PDF",
-   "problems": [],
-   "tech": [],
-   "ms": 3333,
+   "ms": 12672,
    "note": ""
   },
   {
@@ -1612,17 +1515,97 @@
    "name": "صانع الصور",
    "problems": [],
    "tech": [],
-   "ms": 16591,
+   "ms": 9421,
    "note": ""
   },
   {
    "group": "tools",
-   "key": "/tool/qr-code",
-   "path": "/tool/qr-code",
-   "name": "مولد QR كود",
+   "key": "/tool/photo-editor",
+   "path": "/tool/photo-editor",
+   "name": "محرر الصور",
    "problems": [],
    "tech": [],
-   "ms": 2279,
+   "ms": 2420,
+   "note": ""
+  },
+  {
+   "group": "features",
+   "key": "feature:catalog",
+   "path": "/catalog",
+   "name": "كتالوج في دقيقة",
+   "problems": [],
+   "tech": [],
+   "ms": 26409,
+   "note": ""
+  },
+  {
+   "group": "tools",
+   "key": "/tool/poster-maker",
+   "path": "/tool/poster-maker",
+   "name": "مصمم البوستات",
+   "problems": [],
+   "tech": [],
+   "ms": 2414,
+   "note": ""
+  },
+  {
+   "group": "tools",
+   "key": "/tool/image-compress",
+   "path": "/tool/image-compress",
+   "name": "ضغط الصور",
+   "problems": [],
+   "tech": [],
+   "ms": 2382,
+   "note": ""
+  },
+  {
+   "group": "tools",
+   "key": "/tool/image-resize",
+   "path": "/tool/image-resize",
+   "name": "تغيير مقاس الصور",
+   "problems": [],
+   "tech": [],
+   "ms": 4453,
+   "note": ""
+  },
+  {
+   "group": "tools",
+   "key": "/tool/image-convert",
+   "path": "/tool/image-convert",
+   "name": "تحويل صيغة الصور",
+   "problems": [],
+   "tech": [],
+   "ms": 2454,
+   "note": ""
+  },
+  {
+   "group": "tools",
+   "key": "/tool/color-extract",
+   "path": "/tool/color-extract",
+   "name": "ألوان من صورة",
+   "problems": [],
+   "tech": [],
+   "ms": 2282,
+   "note": ""
+  },
+  {
+   "group": "tools",
+   "key": "/tool/watermark",
+   "path": "/tool/watermark",
+   "name": "العلامة المائية",
+   "problems": [],
+   "tech": [],
+   "ms": 4452,
+   "note": ""
+  },
+  {
+   "group": "tools",
+   "key": "/tool/images-to-pdf",
+   "path": "/tool/images-to-pdf",
+   "name": "صور إلى PDF",
+   "problems": [],
+   "tech": [],
+   "ms": 3272,
    "note": ""
   },
   {
@@ -1632,7 +1615,17 @@
    "name": "استخراج نص من صورة",
    "problems": [],
    "tech": [],
-   "ms": 4373,
+   "ms": 4548,
+   "note": ""
+  },
+  {
+   "group": "tools",
+   "key": "/tool/qr-code",
+   "path": "/tool/qr-code",
+   "name": "مولد QR كود",
+   "problems": [],
+   "tech": [],
+   "ms": 2444,
    "note": ""
   },
   {
@@ -1642,7 +1635,7 @@
    "name": "تحسين الصور وتكبيرها",
    "problems": [],
    "tech": [],
-   "ms": 3140,
+   "ms": 2742,
    "note": ""
   },
   {
@@ -1652,7 +1645,7 @@
    "name": "حاسبة النسبة المئوية",
    "problems": [],
    "tech": [],
-   "ms": 3340,
+   "ms": 3153,
    "note": ""
   },
   {
@@ -1662,27 +1655,7 @@
    "name": "الرقم بالحروف",
    "problems": [],
    "tech": [],
-   "ms": 3330,
-   "note": ""
-  },
-  {
-   "group": "features",
-   "key": "feature:amazon-check",
-   "path": "/amazon/check",
-   "name": "أمازون: فاحص رفض الليستنج",
-   "problems": [],
-   "tech": [],
-   "ms": 6728,
-   "note": ""
-  },
-  {
-   "group": "features",
-   "key": "feature:amazon-listing",
-   "path": "/amazon/listing",
-   "name": "أمازون: كاتب الليستنج",
-   "problems": [],
-   "tech": [],
-   "ms": 13713,
+   "ms": 3100,
    "note": ""
   },
   {
@@ -1699,19 +1672,27 @@
    "tech": [
     "locator.click: Timeout 30000ms exceeded. Call log:   - waiting for getByRole('button', { name: 'اعرض إعلاني على 100 زبون' })"
    ],
-   "ms": 32438,
+   "ms": 32281,
    "note": "",
    "shot": "shots/features-test-ad_test-ad.jpg"
   },
   {
    "group": "features",
-   "key": "feature:amazon-profit",
-   "path": "/amazon/profit",
-   "name": "أمازون: حاسبة الربح الصافي",
-   "problems": [],
-   "tech": [],
-   "ms": 2382,
-   "note": ""
+   "key": "feature:photo-ad",
+   "path": "/photo-ad",
+   "name": "صوّرها بموبايلك (إعلان من صورة)",
+   "problems": [
+    {
+     "level": "broken",
+     "text": "كتابة الإعلان ما خلصتش في دقيقة ونص"
+    }
+   ],
+   "tech": [
+    "api: 504 POST https://rising-star-ai.vercel.app/api/ad-pack"
+   ],
+   "ms": 110658,
+   "note": "",
+   "shot": "shots/features-photo-ad_photo-ad.jpg"
   },
   {
    "group": "features",
@@ -1727,9 +1708,39 @@
    "tech": [
     "api: 504 POST https://rising-star-ai.vercel.app/api/ad-pack"
    ],
-   "ms": 65869,
+   "ms": 65776,
    "note": "",
    "shot": "shots/features-voice-post_voice-post.jpg"
+  },
+  {
+   "group": "features",
+   "key": "feature:amazon-listing",
+   "path": "/amazon/listing",
+   "name": "أمازون: كاتب الليستنج",
+   "problems": [],
+   "tech": [],
+   "ms": 11638,
+   "note": ""
+  },
+  {
+   "group": "features",
+   "key": "feature:amazon-competitor",
+   "path": "/amazon/competitor",
+   "name": "أمازون: تحليل المنافس",
+   "problems": [],
+   "tech": [],
+   "ms": 10274,
+   "note": ""
+  },
+  {
+   "group": "features",
+   "key": "feature:amazon-profit",
+   "path": "/amazon/profit",
+   "name": "أمازون: حاسبة الربح الصافي",
+   "problems": [],
+   "tech": [],
+   "ms": 2381,
+   "note": ""
   },
   {
    "group": "features",
@@ -1738,7 +1749,7 @@
    "name": "قارئ الصور",
    "problems": [],
    "tech": [],
-   "ms": 7194,
+   "ms": 7257,
    "note": ""
   },
   {
@@ -1748,36 +1759,126 @@
    "name": "الصوت المعبّر (Gemini)",
    "problems": [],
    "tech": [],
-   "ms": 2458,
+   "ms": 2665,
+   "note": ""
+  },
+  {
+   "group": "features",
+   "key": "feature:amazon-check",
+   "path": "/amazon/check",
+   "name": "أمازون: فاحص رفض الليستنج",
+   "problems": [],
+   "tech": [],
+   "ms": 59851,
    "note": ""
   },
   {
    "group": "ai",
-   "key": "/tool/whatsapp-sales",
-   "path": "/tool/whatsapp-sales",
-   "name": "رسائل واتساب للبيع",
+   "key": "/tool/marketing-plan",
+   "path": "/tool/marketing-plan",
+   "name": "خطة تسويق شهرية",
    "problems": [],
    "tech": [],
-   "ms": 5389,
-   "note": "715 حرف في 3 ثانية"
+   "ms": 11074,
+   "note": "2126 حرف في 9 ثانية"
+  },
+  {
+   "group": "ai",
+   "key": "/tool/logo-ideas",
+   "path": "/tool/logo-ideas",
+   "name": "أفكار اللوجو",
+   "problems": [],
+   "tech": [],
+   "ms": 31573,
+   "note": "1839 حرف في 29 ثانية"
+  },
+  {
+   "group": "ai",
+   "key": "/tool/post",
+   "path": "/tool/post",
+   "name": "كاتب المنشورات",
+   "problems": [],
+   "tech": [],
+   "ms": 18965,
+   "note": "466 حرف في 16 ثانية"
   },
   {
    "group": "features",
-   "key": "feature:amazon-competitor",
-   "path": "/amazon/competitor",
-   "name": "أمازون: تحليل المنافس",
+   "key": "feature:prompt-builder",
+   "path": "/prompts/builder",
+   "name": "صانع البرومبتات",
    "problems": [
     {
      "level": "broken",
-     "text": "التحليل طلّع خطأ: حصلت مشكلة. جرّب تاني."
+     "text": "التوليد طلّع خطأ: حصلت مشكلة. جرّب تاني."
     }
    ],
    "tech": [
-    "api: 504 POST https://rising-star-ai.vercel.app/api/amazon/competitor"
+    "api: 504 POST https://rising-star-ai.vercel.app/api/prompt-gen"
    ],
-   "ms": 63332,
+   "ms": 62633,
    "note": "",
-   "shot": "shots/features-amazon-competitor_amazon_competitor.jpg"
+   "shot": "shots/features-prompt-builder_prompts_builder.jpg"
+  },
+  {
+   "group": "ai",
+   "key": "/tool/review-reply",
+   "path": "/tool/review-reply",
+   "name": "الرد على التقييمات",
+   "problems": [],
+   "tech": [],
+   "ms": 5480,
+   "note": "637 حرف في 3 ثانية"
+  },
+  {
+   "group": "ai",
+   "key": "/tool/proposal",
+   "path": "/tool/proposal",
+   "name": "عرض الخدمة",
+   "problems": [],
+   "tech": [],
+   "ms": 30991,
+   "note": "1799 حرف في 28 ثانية"
+  },
+  {
+   "group": "ai",
+   "key": "/tool/product-desc",
+   "path": "/tool/product-desc",
+   "name": "وصف المنتج",
+   "problems": [],
+   "tech": [],
+   "ms": 35607,
+   "note": "1094 حرف في 33 ثانية"
+  },
+  {
+   "group": "ai",
+   "key": "/tool/seo-article",
+   "path": "/tool/seo-article",
+   "name": "مقال SEO",
+   "problems": [],
+   "tech": [],
+   "ms": 32591,
+   "note": "2860 حرف في 30 ثانية"
+  },
+  {
+   "group": "ai",
+   "key": "/tool/sheet-analyst",
+   "path": "/tool/sheet-analyst",
+   "name": "محلل الجداول",
+   "problems": [],
+   "tech": [],
+   "ms": 28992,
+   "note": "185 حرف في 26 ثانية"
+  },
+  {
+   "group": "ai",
+   "key": "/tool/tiktok-script",
+   "path": "/tool/tiktok-script",
+   "name": "سكريبت فيديو قصير",
+   "problems": [],
+   "tech": [],
+   "ms": 30931,
+   "note": "1182 حرف في 28 ثانية"
   },
   {
    "group": "ai",
@@ -1786,138 +1887,31 @@
    "name": "عناوين يوتيوب",
    "problems": [],
    "tech": [],
-   "ms": 8268,
-   "note": "732 حرف في 6 ثانية"
+   "ms": 8379,
+   "note": "705 حرف في 6 ثانية"
   },
   {
    "group": "ai",
-   "key": "/tool/adspy",
-   "path": "/tool/adspy",
-   "name": "Adspy عربي: جاسوس الإعلانات",
+   "key": "/tool/video-prompt",
+   "path": "/tool/video-prompt",
+   "name": "برومبت الفيديو",
    "problems": [],
    "tech": [],
-   "ms": 7491,
-   "note": "2066 حرف في 5 ثانية"
+   "ms": 29528,
+   "note": "737 حرف في 27 ثانية"
   },
   {
    "group": "ai",
-   "key": "/tool/business-ideas",
-   "path": "/tool/business-ideas",
-   "name": "أفكار مشاريع",
+   "key": "/tool/whatsapp-sales",
+   "path": "/tool/whatsapp-sales",
+   "name": "رسائل واتساب للبيع",
    "problems": [],
    "tech": [],
-   "ms": 9587,
-   "note": "3340 حرف في 7 ثانية"
-  },
-  {
-   "group": "features",
-   "key": "feature:prompt-builder",
-   "path": "/prompts/builder",
-   "name": "صانع البرومبتات",
-   "problems": [],
-   "tech": [
-    "api: 504 POST https://rising-star-ai.vercel.app/api/prompt-gen"
-   ],
-   "ms": 77553,
-   "note": ""
-  },
-  {
-   "group": "ai",
-   "key": "/tool/ad-copy",
-   "path": "/tool/ad-copy",
-   "name": "نص إعلاني",
-   "problems": [],
-   "tech": [],
-   "ms": 31186,
-   "note": "1301 حرف في 28 ثانية"
-  },
-  {
-   "group": "ai",
-   "key": "/tool/caption",
-   "path": "/tool/caption",
-   "name": "كابشن إنستجرام",
-   "problems": [],
-   "tech": [],
-   "ms": 6831,
-   "note": "393 حرف في 4 ثانية"
-  },
-  {
-   "group": "ai",
-   "key": "/tool/business-plan",
-   "path": "/tool/business-plan",
-   "name": "خطة عمل مختصرة",
-   "problems": [],
-   "tech": [],
-   "ms": 12648,
-   "note": "2115 حرف في 10 ثانية"
-  },
-  {
-   "group": "ai",
-   "key": "/tool/email-reply",
-   "path": "/tool/email-reply",
-   "name": "الرد على الإيميل",
-   "problems": [],
-   "tech": [],
-   "ms": 4850,
-   "note": "385 حرف في 2 ثانية"
-  },
-  {
-   "group": "ai",
-   "key": "/tool/image-prompt",
-   "path": "/tool/image-prompt",
-   "name": "برومبت الصور",
-   "problems": [],
-   "tech": [],
-   "ms": 3973,
-   "note": "915 حرف في 1 ثانية"
-  },
-  {
-   "group": "ai",
-   "key": "/tool/landing-page",
-   "path": "/tool/landing-page",
-   "name": "صفحة الهبوط",
-   "problems": [],
-   "tech": [],
-   "ms": 4712,
-   "note": "1219 حرف في 2 ثانية"
-  },
-  {
-   "group": "ai",
-   "key": "/tool/content-calendar",
-   "path": "/tool/content-calendar",
-   "name": "جدول محتوى 30 يوم",
-   "problems": [],
-   "tech": [],
-   "ms": 28938,
-   "note": "1790 حرف في 26 ثانية"
-  },
-  {
-   "group": "ai",
-   "key": "/tool/email-writer",
-   "path": "/tool/email-writer",
-   "name": "كاتب الإيميلات",
-   "problems": [],
-   "tech": [],
-   "ms": 28094,
-   "note": "370 حرف في 26 ثانية"
+   "ms": 29451,
+   "note": "546 حرف في 27 ثانية"
   }
  ],
  "spaces": [
-  {
-   "sub": "resembleai-chatterbox-multilingual-tts",
-   "host": "https://resembleai-chatterbox-multilingual-tts.hf.space",
-   "files": [
-    "components/lab/VideoFactory.js",
-    "components/studio/SpeakCompare.js"
-   ],
-   "feature": "مقارنة الأصوات ومصنع الفيديو",
-   "up": true,
-   "status": 200,
-   "error": "",
-   "ms": 87,
-   "ct": "application/json",
-   "snippet": ""
-  },
   {
    "sub": "black-forest-labs-flux-1-schnell",
    "host": "https://black-forest-labs-flux-1-schnell.hf.space",
@@ -1930,21 +1924,22 @@
    "up": true,
    "status": 200,
    "error": "",
-   "ms": 138,
+   "ms": 165,
    "ct": "application/json",
    "snippet": ""
   },
   {
-   "sub": "zhengpeng7-birefnet-demo",
-   "host": "https://zhengpeng7-birefnet-demo.hf.space",
+   "sub": "resembleai-chatterbox-multilingual-tts",
+   "host": "https://resembleai-chatterbox-multilingual-tts.hf.space",
    "files": [
-    "components/studio/cutout.js"
+    "components/lab/VideoFactory.js",
+    "components/studio/SpeakCompare.js"
    ],
-   "feature": "إزالة الخلفية (السيرفر التاني)",
+   "feature": "مقارنة الأصوات ومصنع الفيديو",
    "up": true,
    "status": 200,
    "error": "",
-   "ms": 157,
+   "ms": 175,
    "ct": "application/json",
    "snippet": ""
   },
@@ -1958,7 +1953,21 @@
    "up": true,
    "status": 200,
    "error": "",
-   "ms": 160,
+   "ms": 209,
+   "ct": "application/json",
+   "snippet": ""
+  },
+  {
+   "sub": "zhengpeng7-birefnet-demo",
+   "host": "https://zhengpeng7-birefnet-demo.hf.space",
+   "files": [
+    "components/studio/cutout.js"
+   ],
+   "feature": "إزالة الخلفية (السيرفر التاني)",
+   "up": true,
+   "status": 200,
+   "error": "",
+   "ms": 269,
    "ct": "application/json",
    "snippet": ""
   }
