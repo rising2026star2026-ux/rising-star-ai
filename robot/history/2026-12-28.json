@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-28T13:42:49.092Z",
+ "total": 117,
+ "ok": 106,
+ "broken": [
+  "/tool/ad-copy",
+  "/tool/seo-article",
+  "/tool/adspy",
+  "/tool/review-reply",
+  "/tool/whatsapp-sales",
+  "/tool/sheet-analyst",
+  "feature:amazon-competitor",
+  "feature:test-ad",
+  "feature:image-reader",
+  "feature:prompt-builder",
+  "feature:amazon-check"
+ ],
+ "warn": 0,
+ "spacesDown": [],
+ "aiTested": [
+  "/tool/proposal",
+  "/tool/review-reply",
+  "/tool/seo-article",
+  "/tool/sheet-analyst",
+  "/tool/tiktok-script",
+  "/tool/video-prompt",
+  "/tool/whatsapp-sales",
+  "/tool/youtube-title",
+  "/tool/ad-copy",
+  "/tool/adspy",
+  "/tool/business-ideas",
+  "/tool/business-plan"
+ ]
+}
