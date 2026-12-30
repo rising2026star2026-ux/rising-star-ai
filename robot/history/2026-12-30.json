@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-30T12:18:40.627Z",
+ "total": 117,
+ "ok": 113,
+ "broken": [
+  "feature:test-ad",
+  "feature:photo-ad",
+  "feature:amazon-listing",
+  "feature:prompt-builder"
+ ],
+ "warn": 0,
+ "spacesDown": [],
+ "aiTested": [
+  "/tool/seo-article",
+  "/tool/sheet-analyst",
+  "/tool/tiktok-script",
+  "/tool/video-prompt",
+  "/tool/whatsapp-sales",
+  "/tool/youtube-title",
+  "/tool/ad-copy",
+  "/tool/adspy",
+  "/tool/business-ideas",
+  "/tool/business-plan",
+  "/tool/caption",
+  "/tool/content-calendar"
+ ]
+}
